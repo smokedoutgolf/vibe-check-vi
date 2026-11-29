@@ -1,4 +1,4 @@
-# vibe-check
+# vibe-check-vi
 
 **A Claude skill that keeps vibe coding fast without wrecking your repo.**
 
@@ -20,7 +20,7 @@ It was built with the wave of AI-assisted **game ports, static recompilers, and 
 ## What's inside
 
 ```
-vibe-check/
+vibe-check-vi/
 ├── SKILL.md                         # the rules Claude follows
 ├── references/
 │   ├── porting-and-recomp.md        # loaded for port / recomp / emulator / decomp work
@@ -31,22 +31,22 @@ vibe-check/
 
 ## Install
 
-**Claude Code:** copy the `vibe-check` folder into your skills directory:
+**Claude Code:** copy the `vibe-check-vi` folder into your skills directory:
 
 ```bash
 # personal (all projects)
-cp -r vibe-check ~/.claude/skills/
+cp -r vibe-check-vi ~/.claude/skills/
 # or per project
-cp -r vibe-check .claude/skills/
+cp -r vibe-check-vi .claude/skills/
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-Copy-Item -Recurse vibe-check "$env:USERPROFILE\.claude\skills\"
+Copy-Item -Recurse vibe-check-vi "$env:USERPROFILE\.claude\skills\"
 ```
 
-**Claude apps (claude.ai / desktop):** zip the `vibe-check` folder and upload it in the Skills section of your settings.
+**Claude apps (claude.ai / desktop):** zip the `vibe-check-vi` folder and upload it in the Skills section of your settings.
 
 The skill turns on by itself when you're vibe coding, for example when you say "just make it work", paste a wall of compiler errors, ask to stub something, or are working on a port or emulator. You can also ask for it directly: *"run a vibe check on this repo"*.
 
@@ -55,7 +55,7 @@ The skill turns on by itself when you're vibe coding, for example when you say "
 You don't need Claude to use the audit:
 
 ```bash
-python vibe-check/scripts/vibe_check.py path/to/your/repo
+python vibe-check-vi/scripts/vibe_check.py path/to/your/repo
 ```
 
 It reports (and never changes anything):

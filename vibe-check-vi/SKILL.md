@@ -1,5 +1,5 @@
 ---
-name: vibe-check
+name: vibe-check-vi
 description: Guardrails for AI-assisted "vibe coding". Use whenever the user is building or changing a codebase mostly by prompting AI with little manual review, especially big ambitious projects like game ports, static recompilation, decompilation, emulators, or engine work. Also use when they say things like "just make it work", "fix all the errors", "rewrite this file", paste walls of compiler errors, ask to stub something out, or want to open a PR to an open-source project. Keeps changes small, verified, committed, and honest about what actually works.
 ---
 
