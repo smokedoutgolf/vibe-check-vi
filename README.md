@@ -62,9 +62,9 @@ It reports (and never changes anything):
 
 | Severity | Checks |
 |---|---|
-| HIGH | no git repo, committed secrets/API keys, committed game binaries or platform files |
-| MEDIUM | no `.gitignore`, lots of uncommitted changes, huge files, `_v2`/`_fixed`/`_backup` duplicates, silent stubs (`// TODO` + `return 0`) |
-| LOW | swallowed errors (`catch (...) {}`, `except: pass`, `@ts-ignore`, disabled warnings), no project notes file |
+| HIGH | no git repo or no commits yet, committed secrets/API keys, committed game binaries or platform files |
+| MEDIUM | no `.gitignore`, secrets in untracked files `.gitignore` doesn't cover, lots of uncommitted changes, huge files, `_v2`/`_fixed`/`_backup` duplicates, silent stubs (`// TODO` + `return 0`) |
+| LOW | swallowed errors (`catch (...) {}`, `except: pass`, `@ts-ignore`, disabled warnings; MEDIUM if more than 3 of one kind), no project notes file |
 | INFO | TODO/FIXME/STUB counts |
 
 ## Scope

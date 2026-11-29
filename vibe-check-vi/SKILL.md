@@ -23,7 +23,7 @@ If the bundled audit script is available, run it for a fast overview:
 python scripts/vibe_check.py <repo-path>
 ```
 
-It flags committed secrets, game binaries and assets, huge files, `_v2`/`_fixed`/`_backup` duplicate files, silent error swallowing, and stub/TODO density. Give the user the top few findings in plain words. Don't paste the whole report.
+It flags committed secrets, game binaries and platform files, huge files, `_v2`/`_fixed`/`_backup` duplicate files, silent error swallowing, and stub/TODO density. Give the user the top few findings in plain words. Don't paste the whole report.
 
 ## 2. How to work
 
