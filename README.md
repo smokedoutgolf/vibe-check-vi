@@ -1,6 +1,6 @@
 # vibe-check-vi
 
-**A Claude skill that keeps vibe coding fast without wrecking your repo.**
+**A Claude skill for vibe coding that commits in small steps, reports whether a change compiles, runs, or was verified, and won't hide errors behind silent stubs or empty catch blocks. Includes a standalone repo audit script.**
 
 AI can write code faster than anyone can read it. That's great until the project turns into a pile of 4,000-line diffs, `renderer_fixed_v2.cpp`, functions stubbed to `return 0`, errors hidden behind `catch (...) {}`, and an AI that says "Done! ✅" about code nobody ran.
 
